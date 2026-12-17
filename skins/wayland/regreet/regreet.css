@@ -1,0 +1,114 @@
+/* Trode Port — ReGreet GTK4 CSS (/etc/greetd/regreet.css) */
+
+window {
+  background: #0b0e0d;
+  color: #dde4e0;
+  font-family: "Chakra Petch", "JetBrainsMono Nerd Font", sans-serif;
+}
+
+frame.background {
+  background: alpha(#111614, 0.96);
+  border: 1px solid #293530;
+  border-top: 2px solid #ff241a;
+  border-radius: 4px;
+  box-shadow: 0 24px 70px alpha(#000000, 0.65);
+}
+
+frame.background > grid {
+  padding: 24px 30px;
+}
+
+frame.background > label {
+  font-family: "Michroma", "JetBrainsMono Nerd Font", sans-serif;
+  color: #dde4e0;
+  padding: 12px 24px;
+  font-size: 12px;
+  letter-spacing: 1.4px;
+}
+
+label {
+  color: #8c9e95;
+}
+
+entry,
+passwordentry,
+combobox button {
+  background: #0b0e0d;
+  color: #dde4e0;
+  border: 1px solid #293530;
+  border-radius: 3px;
+  min-height: 42px;
+  box-shadow: none;
+}
+
+entry:focus-within,
+passwordentry:focus-within {
+  border-color: #ff241a;
+  outline: 2px solid alpha(#ff241a, 0.2);
+  outline-offset: 1px;
+}
+
+button {
+  background: #161d1a;
+  color: #cdd6d1;
+  border: 1px solid #465951;
+  border-radius: 3px;
+  padding: 9px 16px;
+  box-shadow: none;
+  text-shadow: none;
+}
+
+button:hover {
+  background: #1c2420;
+  border-color: #ff3a30;
+  color: #dde4e0;
+}
+
+button:focus-visible {
+  outline: 2px solid #ff241a;
+  outline-offset: 2px;
+}
+
+button.suggested-action {
+  background: #ff241a;
+  color: #0a0606;
+  border-color: #ff241a;
+  font-weight: bold;
+}
+
+button.suggested-action label {
+  color: #0a0606;
+}
+
+button.suggested-action:hover {
+  background: #ff473e;
+  border-color: #ff473e;
+}
+
+button.destructive-action {
+  background: #111614;
+  color: #8c9e95;
+  border-color: #293530;
+  font-size: 13px;
+}
+
+button.destructive-action:hover {
+  color: #ff5c54;
+  border-color: #ff382e;
+}
+
+popover contents {
+  background: #161d1a;
+  color: #dde4e0;
+  border: 1px solid #465951;
+}
+
+selection {
+  background: #2b1312;
+  color: #ecf2ee;
+}
+
+/* Clears the top-shifted emblem on assets/wallpapers/trode-port-login.png */
+overlay > frame.background:nth-child(2) {
+  margin-top: 240px;
+}

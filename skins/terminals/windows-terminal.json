@@ -1,0 +1,23 @@
+{
+  "name": "Trode Port",
+  "background": "#0b0e0d",
+  "foreground": "#dde4e0",
+  "cursorColor": "#ff241a",
+  "selectionBackground": "#2b1312",
+  "black": "#121815",
+  "red": "#ff382e",
+  "green": "#6ea88b",
+  "yellow": "#db9a44",
+  "blue": "#7fa89a",
+  "purple": "#b58d7e",
+  "cyan": "#7cb5a8",
+  "white": "#cdd6d1",
+  "brightBlack": "#596961",
+  "brightRed": "#ff5c54",
+  "brightGreen": "#8cc4a8",
+  "brightYellow": "#ebb266",
+  "brightBlue": "#9cc2b5",
+  "brightPurple": "#cca698",
+  "brightCyan": "#9acec2",
+  "brightWhite": "#ecf2ee"
+}

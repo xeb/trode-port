@@ -1,0 +1,13 @@
+<!-- Merge into ~/.config/labwc/rc.xml after copying TrodePort/ to ~/.local/share/themes/ -->
+<theme>
+  <name>TrodePort</name>
+  <cornerRadius>2</cornerRadius>
+  <maximizedDecoration>titlebar</maximizedDecoration>
+  <titlebar>
+    <layout>:max,close</layout>
+  </titlebar>
+  <font>
+    <name>Chakra Petch Medium</name>
+    <size>12</size>
+  </font>
+</theme>

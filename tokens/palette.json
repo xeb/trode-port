@@ -1,0 +1,135 @@
+{
+  "name": "Trode Port",
+  "slug": "trode-port",
+  "version": "1.0.0",
+  "appearance": "dark",
+  "description": "Cold desaturated hospital slate-sage surfaces over worn black leather, spiked with arterial crimson accents and crisp surgical chalk copy.",
+  "colors": {
+    "bg": "#0b0e0d",
+    "bg_well": "#0d1210",
+    "bg_rail": "#111614",
+    "bg_raised": "#161d1a",
+    "bg_hover": "#1c2420",
+    "border": "#293530",
+    "border_strong": "#465951",
+    "ink": "#dde4e0",
+    "ink_ui": "#cdd6d1",
+    "ink_soft": "#8c9e95",
+    "ink_faint": "#596961",
+    "ink_comment": "#677a71",
+    "accent": "#ff241a",
+    "accent_strong": "#ff473e",
+    "accent_ink": "#0a0606",
+    "accent_tint": "#2b1312",
+    "accent_tint_rgba": "rgba(255, 36, 26, 0.14)",
+    "title": "#ff3a30",
+    "link": "#ff5b52",
+    "link_strong": "#ff8680",
+    "danger": "#ff382e",
+    "danger_bg": "#2e1413",
+    "danger_ink": "#ffd1ce",
+    "ok": "#6ea88b",
+    "ok_bg": "#16261f",
+    "ok_tint_rgba": "rgba(110, 168, 139, 0.14)",
+    "warn": "#db9a44",
+    "warn_bg": "#2a2013",
+    "warn_tint_rgba": "rgba(219, 154, 68, 0.14)",
+    "teal": "#7cb5a8",
+    "scrim": "rgba(4, 6, 5, 0.72)",
+    "wordmark_core": "#ff9a94",
+    "wordmark_glow": "#b80b05"
+  },
+  "ansi16": {
+    "regular": [
+      "#121815",
+      "#ff382e",
+      "#6ea88b",
+      "#db9a44",
+      "#7fa89a",
+      "#b58d7e",
+      "#7cb5a8",
+      "#cdd6d1"
+    ],
+    "bright": [
+      "#596961",
+      "#ff5c54",
+      "#8cc4a8",
+      "#ebb266",
+      "#9cc2b5",
+      "#cca698",
+      "#9acec2",
+      "#ecf2ee"
+    ]
+  },
+  "syntax": {
+    "comment": "#677a71",
+    "punctuation": "#8c9e95",
+    "property": "#9cc2b5",
+    "deleted": "#ff5c54",
+    "inserted": "#8cc4a8",
+    "tag": "#ff5b52",
+    "constant": "#ebb266",
+    "number": "#ebb266",
+    "string": "#8cc4a8",
+    "attrName": "#db9a44",
+    "builtin": "#9acec2",
+    "operator": "#cca698",
+    "variable": "#dde4e0",
+    "attrValue": "#8cc4a8",
+    "keyword": "#ff5c54",
+    "function": "#ff8680",
+    "className": "#7cb5a8",
+    "regex": "#b58d7e"
+  },
+  "fonts": {
+    "display": {
+      "family": "Michroma",
+      "weights": [
+        400
+      ],
+      "tracking_em": 0.09,
+      "transform": "uppercase"
+    },
+    "ui": {
+      "family": "Chakra Petch",
+      "weights": [
+        400,
+        500,
+        600,
+        700
+      ]
+    },
+    "prose": {
+      "family": "Inter",
+      "weights": [
+        400,
+        500,
+        600,
+        700
+      ]
+    },
+    "mono": {
+      "family": "IBM Plex Mono",
+      "terminal_alt": "JetBrainsMono Nerd Font",
+      "weights": [
+        400,
+        500,
+        600
+      ]
+    }
+  },
+  "radius_px": {
+    "sm": 2,
+    "md": 4,
+    "lg": 6,
+    "window_border": 2
+  },
+  "effects": {
+    "scanlines": false,
+    "blur": false,
+    "title_glow": "0 0 12px rgba(255, 36, 26, 0.34)",
+    "accent_glow": "0 0 16px rgba(255, 36, 26, 0.35)",
+    "shadow_sm": "0 1px 3px rgba(0, 0, 0, 0.55)",
+    "shadow_md": "0 14px 36px rgba(0, 0, 0, 0.78), inset 0 2px 0 #ff241a"
+  }
+}

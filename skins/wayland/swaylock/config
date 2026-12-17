@@ -1,0 +1,40 @@
+# Trode Port — Swaylock (~/.config/swaylock/config)
+# Copy assets/wallpapers/trode-port-lock.png to /usr/local/share/trode-port/
+
+image=/usr/local/share/trode-port/trode-port-lock.png
+scaling=fill
+color=0b0e0d
+font=JetBrainsMono Nerd Font
+font-size=18
+indicator-idle-visible
+indicator-radius=88
+indicator-thickness=5
+ignore-empty-password
+show-failed-attempts
+indicator-caps-lock
+
+inside-color=111614f2
+inside-clear-color=161d1af2
+inside-ver-color=16261ff2
+inside-wrong-color=2e1413f2
+inside-caps-lock-color=2a2013f2
+
+ring-color=465951ff
+ring-clear-color=7cb5a8ff
+ring-ver-color=6ea88bff
+ring-wrong-color=ff241aff
+ring-caps-lock-color=db9a44ff
+
+line-uses-inside
+
+text-color=dde4e0ff
+text-clear-color=7cb5a8ff
+text-ver-color=8cc4a8ff
+text-wrong-color=ffd1ceff
+text-caps-lock-color=ebb266ff
+
+key-hl-color=ff241aff
+bs-hl-color=7cb5a8ff
+caps-lock-key-hl-color=db9a44ff
+caps-lock-bs-hl-color=7cb5a8ff
+separator-color=0b0e0dff

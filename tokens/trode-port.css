@@ -1,0 +1,102 @@
+/* Trode Port — Design Tokens (CSS Custom Properties)
+ * Apply via :root or <html data-theme="trode-port">. */
+
+:root,
+[data-theme="trode-port"] {
+  color-scheme: dark;
+
+  /* Surfaces */
+  --tp-bg: #0b0e0d;
+  --tp-bg-well: #0d1210;
+  --tp-bg-rail: #111614;
+  --tp-bg-raised: #161d1a;
+  --tp-bg-hover: #1c2420;
+  --tp-scrim: rgba(4, 6, 5, 0.72);
+
+  /* Borders */
+  --tp-border: #293530;
+  --tp-border-strong: #465951;
+
+  /* Typography inks */
+  --tp-ink: #dde4e0;
+  --tp-ink-ui: #cdd6d1;
+  --tp-ink-soft: #8c9e95;
+  --tp-ink-faint: #596961;
+  --tp-ink-comment: #677a71;
+
+  /* Accent (arterial crimson) */
+  --tp-accent: #ff241a;
+  --tp-accent-strong: #ff473e;
+  --tp-accent-ink: #0a0606;
+  --tp-accent-tint: rgba(255, 36, 26, 0.14);
+  --tp-accent-tint-solid: #2b1312;
+  --tp-title: #ff3a30;
+  --tp-link: #ff5b52;
+  --tp-link-strong: #ff8680;
+  --tp-wordmark-core: #ff9a94;
+  --tp-wordmark-glow: #b80b05;
+
+  /* Semantic */
+  --tp-ok: #6ea88b;
+  --tp-ok-bg: #16261f;
+  --tp-ok-tint: rgba(110, 168, 139, 0.14);
+  --tp-warn: #db9a44;
+  --tp-warn-bg: #2a2013;
+  --tp-warn-tint: rgba(219, 154, 68, 0.14);
+  --tp-danger: #ff382e;
+  --tp-danger-bg: #2e1413;
+  --tp-danger-ink: #ffd1ce;
+  --tp-teal: #7cb5a8;
+
+  /* ANSI 16 */
+  --tp-ansi-0: #121815;
+  --tp-ansi-1: #ff382e;
+  --tp-ansi-2: #6ea88b;
+  --tp-ansi-3: #db9a44;
+  --tp-ansi-4: #7fa89a;
+  --tp-ansi-5: #b58d7e;
+  --tp-ansi-6: #7cb5a8;
+  --tp-ansi-7: #cdd6d1;
+  --tp-ansi-8: #596961;
+  --tp-ansi-9: #ff5c54;
+  --tp-ansi-10: #8cc4a8;
+  --tp-ansi-11: #ebb266;
+  --tp-ansi-12: #9cc2b5;
+  --tp-ansi-13: #cca698;
+  --tp-ansi-14: #9acec2;
+  --tp-ansi-15: #ecf2ee;
+
+  /* Syntax */
+  --tp-syn-comment: #677a71;
+  --tp-syn-punctuation: #8c9e95;
+  --tp-syn-property: #9cc2b5;
+  --tp-syn-deleted: #ff5c54;
+  --tp-syn-inserted: #8cc4a8;
+  --tp-syn-tag: #ff5b52;
+  --tp-syn-constant: #ebb266;
+  --tp-syn-number: #ebb266;
+  --tp-syn-string: #8cc4a8;
+  --tp-syn-attr: #db9a44;
+  --tp-syn-builtin: #9acec2;
+  --tp-syn-operator: #cca698;
+  --tp-syn-variable: #dde4e0;
+  --tp-syn-keyword: #ff5c54;
+  --tp-syn-function: #ff8680;
+  --tp-syn-class: #7cb5a8;
+  --tp-syn-regex: #b58d7e;
+
+  /* Fonts */
+  --tp-font-display: "Michroma", sans-serif;
+  --tp-font-ui: "Chakra Petch", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --tp-font-prose: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --tp-font-mono: "IBM Plex Mono", "JetBrainsMono Nerd Font", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Radii & Shadows */
+  --tp-radius-sm: 2px;
+  --tp-radius-md: 4px;
+  --tp-radius-lg: 6px;
+  --tp-shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.55);
+  --tp-shadow-md: 0 14px 36px rgba(0, 0, 0, 0.78), inset 0 2px 0 #ff241a;
+  --tp-title-glow: 0 0 12px rgba(255, 36, 26, 0.34);
+  --tp-accent-glow: 0 0 16px rgba(255, 36, 26, 0.35);
+}

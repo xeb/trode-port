@@ -1,0 +1,34 @@
+# Trode Port — Alacritty (~/.config/alacritty/themes/trode-port.toml)
+# Import with: [general] / import = ["~/.config/alacritty/themes/trode-port.toml"]
+
+[colors.primary]
+background = "#0b0e0d"
+foreground = "#dde4e0"
+
+[colors.cursor]
+text = "#0a0606"
+cursor = "#ff241a"
+
+[colors.selection]
+text = "#ecf2ee"
+background = "#2b1312"
+
+[colors.normal]
+black   = "#121815"
+red     = "#ff382e"
+green   = "#6ea88b"
+yellow  = "#db9a44"
+blue    = "#7fa89a"
+magenta = "#b58d7e"
+cyan    = "#7cb5a8"
+white   = "#cdd6d1"
+
+[colors.bright]
+black   = "#596961"
+red     = "#ff5c54"
+green   = "#8cc4a8"
+yellow  = "#ebb266"
+blue    = "#9cc2b5"
+magenta = "#cca698"
+cyan    = "#9acec2"
+white   = "#ecf2ee"

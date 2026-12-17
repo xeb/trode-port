@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+
+  <defs>
+    <pattern id="tp-grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#1c2420" stroke-width="0.7" opacity="0.5"/>
+    </pattern>
+    <radialGradient id="tp-halo" cx="50%" cy="50%" r="62%">
+      <stop offset="0%" stop-color="#151e1a" stop-opacity="0.72"/>
+      <stop offset="55%" stop-color="#0d1210" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#070908" stop-opacity="0.96"/>
+    </radialGradient>
+    <radialGradient id="tp-red" cx="50%" cy="46%" r="20%">
+      <stop offset="0%" stop-color="#ff241a" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#ff241a" stop-opacity="0"/>
+    </radialGradient>
+    
+    <filter id="emb-t3-desk-g" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  
+  </defs>
+
+  <rect width="1920" height="1080" fill="#0b0e0d"/>
+  <rect width="1920" height="1080" fill="url(#tp-grid)"/>
+  <rect width="1920" height="1080" fill="url(#tp-halo)"/>
+  <rect width="1920" height="1080" fill="url(#tp-red)"/>
+
+  <path d="M84 48H48V84 M1836 48H1872V84 M48 996V1032H84 M1836 1032H1872V996" fill="none" stroke="#293530" stroke-width="1.2"/>
+  <g fill="none" stroke="#19211d" stroke-width="1.2">
+    <path d="M0 388H116L164 436V596L116 644H0"/>
+    <path d="M0 404H106L148 446V586L106 628H0"/>
+    <path d="M164 516H268"/>
+    <path d="M0 704H142L186 668H304"/>
+    <path d="M1920 388H1804L1756 436V596L1804 644H1920"/>
+    <path d="M1920 404H1814L1772 446V586L1814 628H1920"/>
+    <path d="M1756 516H1652"/>
+    <path d="M1920 704H1778L1734 668H1616"/>
+  </g>
+  <circle cx="268" cy="516" r="3" fill="#b80b05"/>
+  <circle cx="1652" cy="516" r="3" fill="#b80b05"/>
+  <circle cx="304" cy="668" r="2.6" fill="#465951"/>
+  <circle cx="1616" cy="668" r="2.6" fill="#465951"/>
+
+
+  <circle cx="60" cy="60" r="2" fill="#ff241a" opacity="0.5"/>
+  <circle cx="1860" cy="60" r="2" fill="#ff241a" opacity="0.5"/>
+  <circle cx="60" cy="1020" r="2" fill="#465951" opacity="0.6"/>
+  <circle cx="1860" cy="1020" r="2" fill="#465951" opacity="0.6"/>
+
+</svg>

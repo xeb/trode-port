@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+
+  <defs>
+    <pattern id="tp-grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#1c2420" stroke-width="0.7" opacity="0.5"/>
+    </pattern>
+    <radialGradient id="tp-halo" cx="50%" cy="24%" r="62%">
+      <stop offset="0%" stop-color="#151e1a" stop-opacity="0.72"/>
+      <stop offset="55%" stop-color="#0d1210" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#070908" stop-opacity="0.96"/>
+    </radialGradient>
+    <radialGradient id="tp-red" cx="50%" cy="46%" r="20%">
+      <stop offset="0%" stop-color="#ff241a" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#ff241a" stop-opacity="0"/>
+    </radialGradient>
+    
+    <filter id="emb-t3-desk-g" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  
+  </defs>
+
+  <rect width="1920" height="1080" fill="#0b0e0d"/>
+  <rect width="1920" height="1080" fill="url(#tp-grid)"/>
+  <rect width="1920" height="1080" fill="url(#tp-halo)"/>
+  <rect width="1920" height="1080" fill="url(#tp-red)"/>
+
+  <path d="M84 48H48V84 M1836 48H1872V84 M48 996V1032H84 M1836 1032H1872V996" fill="none" stroke="#293530" stroke-width="1.2"/>
+  <g fill="none" stroke="#19211d" stroke-width="1.2">
+    <path d="M0 388H116L164 436V596L116 644H0"/>
+    <path d="M0 404H106L148 446V586L106 628H0"/>
+    <path d="M164 516H268"/>
+    <path d="M0 704H142L186 668H304"/>
+    <path d="M1920 388H1804L1756 436V596L1804 644H1920"/>
+    <path d="M1920 404H1814L1772 446V586L1814 628H1920"/>
+    <path d="M1756 516H1652"/>
+    <path d="M1920 704H1778L1734 668H1616"/>
+  </g>
+  <circle cx="268" cy="516" r="3" fill="#b80b05"/>
+  <circle cx="1652" cy="516" r="3" fill="#b80b05"/>
+  <circle cx="304" cy="668" r="2.6" fill="#465951"/>
+  <circle cx="1616" cy="668" r="2.6" fill="#465951"/>
+
+
+  <text x="80" y="72" font-family="IBM Plex Mono, monospace" font-size="13" fill="#596961" letter-spacing="3">TRODE PORT  /  LOCKED</text>
+  <text x="1840" y="72" font-family="IBM Plex Mono, monospace" font-size="13" fill="#596961" letter-spacing="3" text-anchor="end">CHASSIS  /  01</text>
+  <text x="80" y="1020" font-family="IBM Plex Mono, monospace" font-size="13" fill="#ff3a30" letter-spacing="3">NODE // 01</text>
+  <text x="1840" y="1020" font-family="IBM Plex Mono, monospace" font-size="13" fill="#596961" letter-spacing="3" text-anchor="end">SESSION  /  LOCK</text>
+  <g fill="none" transform="translate(894 110) scale(0.73)"><g stroke="#2C3933" stroke-width="0.9">
+    <circle cx="90" cy="90" r="76" stroke-dasharray="3 5"/>
+    <line x1="6" y1="90" x2="174" y2="90"/>
+    <line x1="90" y1="6" x2="90" y2="174"/>
+    <path d="M22 30H30M26 26V34M150 30H158M154 26V34M22 150H30M26 146V154M150 150H158M154 146V154" stroke="#4D6158" stroke-width="1.1"/>
+  </g>
+  <!-- Horizontal mounting flange -->
+  <path d="M26 78 L52 78 L58 70 L122 70 L128 78 L154 78 L158 84 L158 96 L154 102 L128 102 L122 110 L58 110 L52 102 L26 102 L22 96 L22 84 Z"
+        fill="#131916" stroke="#6B7F75" stroke-width="1.6"/>
+  <line x1="30" y1="86" x2="48" y2="86" stroke="#3F4F47" stroke-width="1.2"/>
+  <line x1="30" y1="94" x2="48" y2="94" stroke="#3F4F47" stroke-width="1.2"/>
+  <line x1="132" y1="86" x2="150" y2="86" stroke="#3F4F47" stroke-width="1.2"/>
+  <line x1="132" y1="94" x2="150" y2="94" stroke="#3F4F47" stroke-width="1.2"/>
+  <!-- Outer machined bezel -->
+  <circle cx="90" cy="90" r="38" fill="#0D1210" stroke="#96ABA0" stroke-width="2.2"/>
+  <circle cx="90" cy="90" r="30" stroke="#46574F" stroke-width="1.3" stroke-dasharray="10 4"/>
+  <circle cx="90" cy="90" r="22" stroke="#C7D4CD" stroke-width="1.5"/>
+  <!-- Inner arterial contact -->
+  <circle cx="90" cy="90" r="14" stroke="#FF241A" stroke-width="2.0" filter="url(#emb-t3-desk-g)"/>
+  <circle cx="90" cy="90" r="7" fill="#090C0B" stroke="#FF4B42" stroke-width="1.6"/>
+  <circle cx="90" cy="90" r="3.2" fill="#FF241A" filter="url(#emb-t3-desk-g)"/>
+  <!-- Cardinal notch ticks -->
+  <g stroke="#FF241A" stroke-width="1.6">
+    <line x1="90" y1="42" x2="90" y2="50"/>
+    <line x1="90" y1="130" x2="90" y2="138"/>
+  </g></g>
+  <text x="960" y="302" font-family="Michroma, sans-serif" font-size="30" fill="#ff3a30" letter-spacing="8" text-anchor="middle">TRODE PORT</text>
+  <text x="960" y="340" font-family="IBM Plex Mono, monospace" font-size="12" fill="#8c9e95" letter-spacing="7" text-anchor="middle">JACK  IN</text>
+  <line x1="924" y1="360" x2="996" y2="360" stroke="#ff241a" stroke-width="2"/>
+  <circle cx="960" cy="540" r="102" fill="none" stroke="#293530" stroke-width="0.9" stroke-dasharray="4 6"/>
+  <line x1="1068.00" y1="540.00" x2="1082.00" y2="540.00" stroke="#ff241a" stroke-width="1.6"/>
+  <line x1="1066.36" y1="558.75" x2="1070.30" y2="559.45" stroke="#293530" stroke-width="1.0"/>
+  <line x1="1061.49" y1="576.94" x2="1065.25" y2="578.31" stroke="#293530" stroke-width="1.0"/>
+  <line x1="1053.53" y1="594.00" x2="1060.46" y2="598.00" stroke="#465951" stroke-width="1.0"/>
+  <line x1="1042.73" y1="609.42" x2="1045.80" y2="611.99" stroke="#293530" stroke-width="1.0"/>
+  <line x1="1029.42" y1="622.73" x2="1031.99" y2="625.80" stroke="#293530" stroke-width="1.0"/>
+  <line x1="1014.00" y1="633.53" x2="1018.00" y2="640.46" stroke="#465951" stroke-width="1.0"/>
+  <line x1="996.94" y1="641.49" x2="998.31" y2="645.25" stroke="#293530" stroke-width="1.0"/>
+  <line x1="978.75" y1="646.36" x2="979.45" y2="650.30" stroke="#293530" stroke-width="1.0"/>
+  <line x1="960.00" y1="648.00" x2="960.00" y2="662.00" stroke="#ff241a" stroke-width="1.6"/>
+  <line x1="941.25" y1="646.36" x2="940.55" y2="650.30" stroke="#293530" stroke-width="1.0"/>
+  <line x1="923.06" y1="641.49" x2="921.69" y2="645.25" stroke="#293530" stroke-width="1.0"/>
+  <line x1="906.00" y1="633.53" x2="902.00" y2="640.46" stroke="#465951" stroke-width="1.0"/>
+  <line x1="890.58" y1="622.73" x2="888.01" y2="625.80" stroke="#293530" stroke-width="1.0"/>
+  <line x1="877.27" y1="609.42" x2="874.20" y2="611.99" stroke="#293530" stroke-width="1.0"/>
+  <line x1="866.47" y1="594.00" x2="859.54" y2="598.00" stroke="#465951" stroke-width="1.0"/>
+  <line x1="858.51" y1="576.94" x2="854.75" y2="578.31" stroke="#293530" stroke-width="1.0"/>
+  <line x1="853.64" y1="558.75" x2="849.70" y2="559.45" stroke="#293530" stroke-width="1.0"/>
+  <line x1="852.00" y1="540.00" x2="838.00" y2="540.00" stroke="#ff241a" stroke-width="1.6"/>
+  <line x1="853.64" y1="521.25" x2="849.70" y2="520.55" stroke="#293530" stroke-width="1.0"/>
+  <line x1="858.51" y1="503.06" x2="854.75" y2="501.69" stroke="#293530" stroke-width="1.0"/>
+  <line x1="866.47" y1="486.00" x2="859.54" y2="482.00" stroke="#465951" stroke-width="1.0"/>
+  <line x1="877.27" y1="470.58" x2="874.20" y2="468.01" stroke="#293530" stroke-width="1.0"/>
+  <line x1="890.58" y1="457.27" x2="888.01" y2="454.20" stroke="#293530" stroke-width="1.0"/>
+  <line x1="906.00" y1="446.47" x2="902.00" y2="439.54" stroke="#465951" stroke-width="1.0"/>
+  <line x1="923.06" y1="438.51" x2="921.69" y2="434.75" stroke="#293530" stroke-width="1.0"/>
+  <line x1="941.25" y1="433.64" x2="940.55" y2="429.70" stroke="#293530" stroke-width="1.0"/>
+  <line x1="960.00" y1="432.00" x2="960.00" y2="418.00" stroke="#ff241a" stroke-width="1.6"/>
+  <line x1="978.75" y1="433.64" x2="979.45" y2="429.70" stroke="#293530" stroke-width="1.0"/>
+  <line x1="996.94" y1="438.51" x2="998.31" y2="434.75" stroke="#293530" stroke-width="1.0"/>
+  <line x1="1014.00" y1="446.47" x2="1018.00" y2="439.54" stroke="#465951" stroke-width="1.0"/>
+  <line x1="1029.42" y1="457.27" x2="1031.99" y2="454.20" stroke="#293530" stroke-width="1.0"/>
+  <line x1="1042.73" y1="470.58" x2="1045.80" y2="468.01" stroke="#293530" stroke-width="1.0"/>
+  <line x1="1053.53" y1="486.00" x2="1060.46" y2="482.00" stroke="#465951" stroke-width="1.0"/>
+  <line x1="1061.49" y1="503.06" x2="1065.25" y2="501.69" stroke="#293530" stroke-width="1.0"/>
+  <line x1="1066.36" y1="521.25" x2="1070.30" y2="520.55" stroke="#293530" stroke-width="1.0"/>
+  <text x="960" y="704" font-family="Michroma, sans-serif" font-size="17" fill="#dde4e0" letter-spacing="3.5" text-anchor="middle">ENTER YOUR PASSWORD</text>
+  <text x="960" y="742" font-family="Chakra Petch, sans-serif" font-size="15" fill="#8c9e95" letter-spacing="1" text-anchor="middle">Type to unlock  ·  press Enter to verify</text>
+  <text x="960" y="814" font-family="IBM Plex Mono, monospace" font-size="12" fill="#ff3a30" letter-spacing="4" text-anchor="middle">[ SESSION LOCKED ]</text>
+
+</svg>

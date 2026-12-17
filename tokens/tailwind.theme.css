@@ -1,0 +1,42 @@
+/* Trode Port — Tailwind CSS v4 @theme block */
+@theme {
+  --color-tp-bg: #0b0e0d;
+  --color-tp-well: #0d1210;
+  --color-tp-rail: #111614;
+  --color-tp-raised: #161d1a;
+  --color-tp-hover: #1c2420;
+  --color-tp-border: #293530;
+  --color-tp-border-strong: #465951;
+
+  --color-tp-ink: #dde4e0;
+  --color-tp-ink-ui: #cdd6d1;
+  --color-tp-ink-soft: #8c9e95;
+  --color-tp-ink-faint: #596961;
+  --color-tp-ink-comment: #677a71;
+
+  --color-tp-accent: #ff241a;
+  --color-tp-accent-strong: #ff473e;
+  --color-tp-accent-ink: #0a0606;
+  --color-tp-accent-tint: #2b1312;
+  --color-tp-title: #ff3a30;
+  --color-tp-link: #ff5b52;
+  --color-tp-link-strong: #ff8680;
+
+  --color-tp-ok: #6ea88b;
+  --color-tp-ok-bg: #16261f;
+  --color-tp-warn: #db9a44;
+  --color-tp-warn-bg: #2a2013;
+  --color-tp-danger: #ff382e;
+  --color-tp-danger-bg: #2e1413;
+  --color-tp-danger-ink: #ffd1ce;
+  --color-tp-teal: #7cb5a8;
+
+  --font-display: "Michroma", sans-serif;
+  --font-ui: "Chakra Petch", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", "JetBrainsMono Nerd Font", ui-monospace, monospace;
+
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 6px;
+}

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en" data-theme="trode-port">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trode Port — Live Specimen</title>
+  <link rel="stylesheet" href="./fonts.css">
+  <link rel="stylesheet" href="./trode-port.css">
+  <style>
+    body { margin: 0; padding: 48px 24px 80px; background-image: linear-gradient(#1c24202e 1px, transparent 1px), linear-gradient(90deg, #1c24202e 1px, transparent 1px); background-size: 48px 48px; }
+    .wrap { max-width: 1040px; margin: 0 auto; display: grid; gap: 36px; }
+    header { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-bottom: 24px; border-bottom: 1px solid var(--tp-border); }
+    .brand { display: flex; align-items: center; gap: 16px; }
+    h1 { margin: 0; font-size: 26px; }
+    h2 { margin: 0 0 14px; font-size: 13px; }
+    .swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+    .sw { background: var(--tp-bg-rail); border: 1px solid var(--tp-border); border-radius: 4px; overflow: hidden; cursor: pointer; }
+    .sw:hover { border-color: var(--tp-accent); }
+    .chip { height: 52px; border-bottom: 1px solid var(--tp-border); }
+    .sw-meta { padding: 8px 10px; font-family: var(--tp-font-mono); font-size: 11px; }
+    .sw-name { color: var(--tp-ink); font-weight: 600; }
+    .sw-hex { color: var(--tp-ink-soft); margin-top: 2px; }
+    .row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+    .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    @media (max-width: 760px) { .grid2 { grid-template-columns: 1fr; } }
+    pre { margin: 0; padding: 16px; background: var(--tp-bg-well); border: 1px solid var(--tp-border); border-radius: 4px; font-family: var(--tp-font-mono); font-size: 13px; line-height: 1.65; overflow-x: auto; }
+    .c-c { color: var(--tp-syn-comment); } .c-k { color: var(--tp-syn-keyword); } .c-f { color: var(--tp-syn-function); }
+    .c-s { color: var(--tp-syn-string); } .c-n { color: var(--tp-syn-number); } .c-t { color: var(--tp-syn-class); }
+    .toast { position: fixed; bottom: 20px; right: 20px; background: var(--tp-bg-raised); border: 2px solid var(--tp-accent); padding: 10px 14px; font-family: var(--tp-font-mono); font-size: 12px; border-radius: 2px; opacity: 0; transition: opacity .15s; pointer-events: none; }
+    .toast.show { opacity: 1; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <img src="../../assets/mark-trode.svg" width="44" height="44" alt="">
+        <div>
+          <h1 class="tp-title">Trode Port</h1>
+          <div class="tp-kicker" style="margin-top:4px;">JACK IN · DESIGN SPECIMEN</div>
+        </div>
+      </div>
+      <div class="row">
+        <span class="tp-badge tp-badge-ok">● WCAG AA</span>
+        <span class="tp-badge">DARK ONLY</span>
+      </div>
+    </header>
+
+    <section>
+      <h2 class="tp-title">Palette (click swatch to copy)</h2>
+      <div class="swatches" id="swatches"></div>
+    </section>
+
+    <section class="grid2">
+      <div class="tp-card" style="padding:22px; display:grid; gap:16px;">
+        <h2 class="tp-title" style="margin:0;">Controls &amp; Badges</h2>
+        <p style="margin:0; color:var(--tp-ink-soft); line-height:1.6;">
+          Surgical chalk prose over cold slate-sage panels. Inline references like <span class="tp-code-inline">wss://relay.example.org</span> stay crisp without glare.
+        </p>
+        <input class="tp-input" value="jack-in --profile trode-port" aria-label="Sample input">
+        <div class="row">
+          <button class="tp-btn tp-btn-primary" type="button">Primary Action</button>
+          <button class="tp-btn" type="button">Secondary</button>
+          <span class="tp-badge tp-badge-ok">Ready</span>
+          <span class="tp-badge tp-badge-warn">Waiting</span>
+          <span class="tp-badge tp-badge-danger">Retry</span>
+        </div>
+      </div>
+      <pre><span class="c-c">// Trode Port syntax specimen</span>
+<span class="c-k">export async function</span> <span class="c-f">connect</span>(url: <span class="c-t">string</span>) {
+  <span class="c-k">const</span> keepaliveMs = <span class="c-n">25_000</span>;
+  <span class="c-k">const</span> label = <span class="c-s">"trode-port"</span>;
+  <span class="c-k">return</span> { url, keepaliveMs, label };
+}</pre>
+    </section>
+  </div>
+  <div class="toast" id="toast">Copied</div>
+  <script>
+    const items = [
+      ["bg", "#0b0e0d"], ["bg-well", "#0d1210"], ["bg-rail", "#111614"], ["bg-raised", "#161d1a"],
+      ["bg-hover", "#1c2420"], ["border", "#293530"], ["border-strong", "#465951"], ["ink", "#dde4e0"],
+      ["ink-soft", "#8c9e95"], ["ink-comment", "#677a71"], ["accent", "#ff241a"], ["title", "#ff3a30"],
+      ["link", "#ff5b52"], ["ok", "#6ea88b"], ["warn", "#db9a44"], ["teal", "#7cb5a8"]
+    ];
+    const el = document.getElementById("swatches"), toast = document.getElementById("toast");
+    items.forEach(([n, h]) => {
+      const d = document.createElement("div");
+      d.className = "sw";
+      d.innerHTML = `<div class="chip" style="background:${h}"></div><div class="sw-meta"><div class="sw-name">${n}</div><div class="sw-hex">${h.toUpperCase()}</div></div>`;
+      d.onclick = () => { navigator.clipboard?.writeText(h); toast.textContent = `Copied ${h}`; toast.classList.add("show"); clearTimeout(window._t); window._t = setTimeout(() => toast.classList.remove("show"), 1200); };
+      el.appendChild(d);
+    });
+  </script>
+</body>
+</html>

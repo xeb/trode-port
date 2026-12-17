@@ -1,0 +1,80 @@
+/* Trode Port — Waybar (Sway & Labwc) */
+* {
+  font-family: "JetBrainsMono Nerd Font", "IBM Plex Mono", monospace;
+  font-size: 12px;
+  border: none;
+  border-radius: 0;
+}
+
+window#waybar {
+  background: #111614;
+  color: #dde4e0;
+  border-bottom: 1px solid #293530;
+}
+
+#custom-menu {
+  color: #ff3a30;
+  padding: 0 14px;
+  font-weight: bold;
+  border-right: 1px solid #293530;
+}
+
+#custom-menu:hover {
+  background: #1c2420;
+  color: #ff5b52;
+}
+
+#workspaces button {
+  color: #596961;
+  padding: 0 11px;
+  border-bottom: 2px solid transparent;
+}
+
+#workspaces button:hover {
+  color: #dde4e0;
+  background: #161d1a;
+}
+
+#workspaces button.focused,
+#workspaces button.active {
+  color: #ff3a30;
+  background: #161d1a;
+  border-bottom: 2px solid #ff241a;
+}
+
+#workspaces button.urgent {
+  color: #0a0606;
+  background: #ff241a;
+}
+
+#clock {
+  color: #dde4e0;
+  padding: 0 14px;
+}
+
+#network,
+#battery,
+#cpu,
+#memory,
+#pulseaudio {
+  color: #8c9e95;
+  padding: 0 12px;
+  border-left: 1px solid #293530;
+}
+
+#pulseaudio.muted {
+  color: #596961;
+}
+
+#battery.charging,
+#battery.full {
+  color: #6ea88b;
+}
+
+#battery.warning {
+  color: #db9a44;
+}
+
+#battery.critical {
+  color: #ff382e;
+}

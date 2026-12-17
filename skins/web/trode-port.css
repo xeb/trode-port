@@ -1,0 +1,111 @@
+/* Trode Port — Drop-in Web Component Primitives */
+@import "../../tokens/trode-port.css";
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body {
+  background: var(--tp-bg);
+  color: var(--tp-ink);
+  font-family: var(--tp-font-prose);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--tp-accent-tint-solid);
+  color: var(--tp-ansi-15);
+}
+
+a { color: var(--tp-link); text-underline-offset: 3px; }
+a:hover { color: var(--tp-link-strong); }
+
+.tp-title {
+  font-family: var(--tp-font-display);
+  color: var(--tp-title);
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  text-shadow: var(--tp-title-glow);
+}
+
+.tp-kicker {
+  font-family: var(--tp-font-mono);
+  font-size: 11px;
+  letter-spacing: 0.38em;
+  text-transform: uppercase;
+  color: var(--tp-ink-soft);
+}
+
+.tp-card {
+  background: var(--tp-bg-rail);
+  border: 1px solid var(--tp-border);
+  border-top: 2px solid var(--tp-accent);
+  border-radius: var(--tp-radius-md);
+  box-shadow: var(--tp-shadow-sm);
+}
+
+.tp-panel {
+  background: var(--tp-bg-raised);
+  border: 1px solid var(--tp-border);
+  border-radius: var(--tp-radius-md);
+}
+
+.tp-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 16px;
+  border-radius: var(--tp-radius-sm);
+  border: 1px solid var(--tp-border-strong);
+  background: var(--tp-bg-raised);
+  color: var(--tp-ink-ui);
+  font-family: var(--tp-font-ui);
+  font-weight: 500;
+  font-size: 14px;
+  cursor: pointer;
+}
+.tp-btn:hover { background: var(--tp-bg-hover); border-color: var(--tp-title); color: var(--tp-ink); }
+
+.tp-btn-primary {
+  background: var(--tp-accent);
+  border-color: var(--tp-accent);
+  color: var(--tp-accent-ink);
+  font-weight: 600;
+  box-shadow: var(--tp-accent-glow);
+}
+.tp-btn-primary:hover { background: var(--tp-accent-strong); border-color: var(--tp-accent-strong); color: var(--tp-accent-ink); }
+
+.tp-input {
+  background: var(--tp-bg-well);
+  border: 1px solid var(--tp-border);
+  border-radius: var(--tp-radius-sm);
+  color: var(--tp-ink);
+  font-family: var(--tp-font-ui);
+  padding: 10px 12px;
+  outline: none;
+}
+.tp-input:focus { border-color: var(--tp-accent); box-shadow: 0 0 0 2px var(--tp-accent-tint); }
+
+.tp-code-inline {
+  font-family: var(--tp-font-mono);
+  font-size: 0.9em;
+  background: var(--tp-bg-raised);
+  border: 1px solid var(--tp-border);
+  color: var(--tp-link);
+  padding: 1px 6px;
+  border-radius: var(--tp-radius-sm);
+}
+
+.tp-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 9px;
+  font-family: var(--tp-font-mono);
+  font-size: 11px;
+  border-radius: var(--tp-radius-sm);
+  border: 1px solid var(--tp-border);
+  background: var(--tp-bg-raised);
+  color: var(--tp-ink-soft);
+}
+.tp-badge-ok { color: var(--tp-ok); background: var(--tp-ok-bg); border-color: rgba(110, 168, 139, 0.35); }
+.tp-badge-warn { color: var(--tp-warn); background: var(--tp-warn-bg); border-color: rgba(219, 154, 68, 0.35); }
+.tp-badge-danger { color: var(--tp-danger-ink); background: var(--tp-danger-bg); border-color: rgba(255, 56, 46, 0.45); }

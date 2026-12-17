@@ -1,0 +1,24 @@
+# Trode Port — Labwc / Openbox window decorations
+border.width: 2
+window.active.border.color: #ff241a
+window.inactive.border.color: #293530
+window.active.title.bg.color: #161d1a
+window.inactive.title.bg.color: #111614
+window.active.label.text.color: #dde4e0
+window.inactive.label.text.color: #596961
+window.active.button.unpressed.image.color: #cdd6d1
+window.inactive.button.unpressed.image.color: #596961
+window.button.width: 28
+window.button.height: 28
+window.button.hover.bg.color: #ff241a2e
+window.label.text.justify: left
+menu.items.bg.color: #111614
+menu.items.text.color: #8c9e95
+menu.items.active.bg.color: #1c2420
+menu.items.active.text.color: #dde4e0
+menu.border.color: #ff241a
+osd.bg.color: #111614
+osd.border.color: #ff241a
+osd.label.text.color: #dde4e0
+osd.window-switcher.style-classic.item.active.bg.color: #1c2420
+osd.window-switcher.style-classic.item.active.border.color: #ff241a

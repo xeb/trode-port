@@ -1,0 +1,57 @@
+{
+  "id": "trode-port",
+  "label": "Trode Port",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0b0e0d",
+    "foreground": "#dde4e0",
+    "primary": "#ff241a",
+    "primaryForeground": "#0a0606",
+    "codeForeground": "#7cb5a8",
+    "sidebar": "#111614",
+    "card": "#111614",
+    "homeGlow": "#ff241a24",
+    "border": "#293530cc",
+    "cardBorder": "#293530",
+    "link": "#ff5b52",
+    "success": "#6ea88b",
+    "warning": "#db9a44",
+    "error": "#ff382e",
+    "sidebarStrong": "#0d1210",
+    "cardStrong": "#161d1a",
+    "borderStrong": "#465951",
+    "cardBorderStrong": "#465951"
+  },
+  "syntax": {
+    "comment": "#677a71",
+    "punctuation": "#8c9e95",
+    "property": "#9cc2b5",
+    "deleted": "#ff5c54",
+    "inserted": "#8cc4a8",
+    "tag": "#ff5b52",
+    "constant": "#ebb266",
+    "number": "#ebb266",
+    "string": "#8cc4a8",
+    "attrName": "#db9a44",
+    "builtin": "#9acec2",
+    "operator": "#cca698",
+    "variable": "#dde4e0",
+    "attrValue": "#8cc4a8",
+    "keyword": "#ff5c54",
+    "function": "#ff8680",
+    "className": "#7cb5a8",
+    "regex": "#b58d7e"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/wallpaper-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/wallpaper-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.9
+    }
+  }
+}

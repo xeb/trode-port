@@ -1,0 +1,21 @@
+system: "base16"
+name: "Trode Port"
+author: "xeb"
+variant: "dark"
+palette:
+  base00: "#0b0e0d" # leather base
+  base01: "#111614" # rail / bar
+  base02: "#161d1a" # raised / selection bg
+  base03: "#596961" # stencil / comments
+  base04: "#8c9e95" # sage grey / secondary
+  base05: "#dde4e0" # surgical chalk
+  base06: "#cdd6d1" # UI chalk
+  base07: "#ecf2ee" # bright chalk
+  base08: "#ff382e" # arterial crimson / danger
+  base09: "#db9a44" # amber / warn / constants
+  base0A: "#ebb266" # bright amber / classes
+  base0B: "#6ea88b" # sage live / strings
+  base0C: "#7cb5a8" # teal / support / regex
+  base0D: "#7fa89a" # steel sage / functions
+  base0E: "#ff5c54" # bright crimson / keywords
+  base0F: "#b58d7e" # muted copper / deprecated

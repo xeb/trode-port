@@ -1,0 +1,24 @@
+# Trode Port — ReGreet config example (/etc/greetd/regreet.toml)
+skip_selection = false
+
+[background]
+path = "/usr/local/share/trode-port/trode-port-login.png"
+fit = "Cover"
+
+[GTK]
+application_prefer_dark_theme = true
+font_name = "JetBrainsMono Nerd Font 12"
+theme_name = "Adwaita"
+cursor_theme_name = "Adwaita"
+icon_theme_name = "Adwaita"
+
+[appearance]
+greeting_msg = "Welcome back."
+
+[widget.clock]
+format = "%a, %d %b  ·  %H:%M"
+resolution = "1s"
+
+[commands]
+reboot = ["systemctl", "reboot"]
+poweroff = ["systemctl", "poweroff"]

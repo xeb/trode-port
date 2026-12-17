@@ -1,0 +1,26 @@
+# Trode Port — Ghostty (~/.config/ghostty/themes/trode-port)
+# Activate with: theme = trode-port
+
+background = #0b0e0d
+foreground = #dde4e0
+cursor-color = #ff241a
+cursor-text = #0a0606
+selection-background = #2b1312
+selection-foreground = #ecf2ee
+
+palette = 0=#121815
+palette = 1=#ff382e
+palette = 2=#6ea88b
+palette = 3=#db9a44
+palette = 4=#7fa89a
+palette = 5=#b58d7e
+palette = 6=#7cb5a8
+palette = 7=#cdd6d1
+palette = 8=#596961
+palette = 9=#ff5c54
+palette = 10=#8cc4a8
+palette = 11=#ebb266
+palette = 12=#9cc2b5
+palette = 13=#cca698
+palette = 14=#9acec2
+palette = 15=#ecf2ee
